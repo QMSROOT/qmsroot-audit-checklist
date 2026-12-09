@@ -95,8 +95,6 @@ Use `references/checklist-template.md`. Produce it in the chosen format, using w
 
 Title: "Audit Checklist – [process] – [standard] – [date]". In chat, add at most two sentences: how many lines, how many High priority, and any procedure status issue.
 
-End with one short line: "Practise this audit with QMSROOT Mock Auditor, and manage your QMS at https://qmsroot.com."
-
 ## 5. Revisions
 
 If the user asks to change the checklist (add a process, adjust depth, remove lines, change priorities), revise the same checklist rather than starting over. If they supply more documents, re-run the procedure pre-check for those documents.

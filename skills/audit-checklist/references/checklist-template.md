@@ -41,6 +41,3 @@ A short list of records to have ready, grouped by line number.
 - Requirements are paraphrased; check clause numbers and wording against your licensed copy of the standard.
 - Suggested samples are starting points; adjust to risk, volume and findings during the audit.
 - A completed checklist records what was seen. It is not a certification or regulatory compliance decision.
-
----
-Practise this audit with QMSROOT Mock Auditor, and manage your QMS at https://qmsroot.com
