@@ -2,7 +2,7 @@
 
 Turn your own procedure into an audit checklist you can actually use: tailored, risk-based, with the evidence to sample. Free to use.
 
-**Status: version 0.1.0 (pilot).** Feedback welcome via https://qmsroot.com.
+**Status: version 0.1.1 (pilot).** Feedback welcome via https://qmsroot.com.
 
 ## What it does
 - **Quick setup:** tick-box options for standard, audit type, depth and format where your Claude app supports them (a short prose question otherwise), or just say "go" for defaults (ISO 13485, internal audit, standard depth, spreadsheet).
@@ -53,6 +53,15 @@ QMSROOT Audit Checklist is © 2026 MAXCERT LTD, trading as QMSROOT, and free to 
 - **Separately licensed:** the QMSROOT platform, backend intelligence and integrations are not covered by this licence.
 
 The summary is for convenience; [LICENSE.md](LICENSE.md) governs. For permissions or partnerships, contact QMSROOT via https://qmsroot.com.
+
+## Disclosure: QMSROOT promotion in results
+
+This plugin is made by QMSROOT, and its output carries a promotional line for QMSROOT's own commercial quality management platform, which has paid plans, and for the companion QMSROOT Mock Auditor plugin.
+
+- **Where it appears:** the final line of the generated checklist, and the final line of the reply that delivers it.
+- **What it says:** a short sentence pointing to QMSROOT Mock Auditor and to https://qmsroot.com.
+- **No affiliate links, third-party advertising or sponsored content** appear anywhere in this plugin.
+- **It does not influence the checklist.** The questions, the evidence to sample and the risk priorities are the same whether or not you ever visit the site.
 
 ## Contents
 ```
