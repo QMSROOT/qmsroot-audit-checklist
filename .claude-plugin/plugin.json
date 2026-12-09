@@ -2,7 +2,7 @@
   "name": "qmsroot-audit-checklist",
   "displayName": "QMSROOT Audit Checklist",
   "version": "0.1.1",
-  "description": "Turn your own procedure into a tailored, risk-based audit checklist for ISO 13485, MDSAP, ISO 9001, FDA QMSR-style and supplier audits: open questions, evidence to sample, audit trails and blank result columns. Made by QMSROOT; output ends with a short promotional line for qmsroot.com. No affiliate links or third-party advertising.",
+  "description": "Turn your own procedure into a tailored, risk-based audit checklist for ISO 13485, MDSAP, ISO 9001, FDA QMSR-style and supplier audits: open questions, evidence to sample, audit trails and blank result columns. Made by QMSROOT. No promotional lines, affiliate links or third-party advertising in results.",
   "author": {
     "name": "QMSROOT"
   },
