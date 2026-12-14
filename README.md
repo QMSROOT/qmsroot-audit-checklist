@@ -18,7 +18,7 @@ Turn your own procedure into an audit checklist you can actually use: tailored, 
 Pairs with **QMSROOT Mock Auditor**: build the checklist, then practise the audit.
 
 ## Getting started
-Add the plugin from the Claude directory, then start a new conversation and type `/audit-checklist` or "make me an audit checklist". Claude should ask for the standard, audit type, depth and format.
+Start a new conversation and type `/audit-checklist` or "make me an audit checklist". Claude should ask for the standard, audit type, depth and format.
 
 ## What it runs and sends
 The plugin is only instructions and reference text. It executes no code, reaches no outside service and sends your material nowhere. Documents you upload are handled by Claude like any other conversation content. The checklist is created with whatever spreadsheet or document tool your Claude session already has, or shown in the chat.
@@ -30,7 +30,7 @@ The plugin is only instructions and reference text. It executes no code, reaches
 - Anonymise everything you share. Your organisation's AI policy applies.
 
 ## Licence
-QMSROOT Audit Checklist is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (see [LICENSE.md](LICENSE.md)). In short:
+QMSROOT Audit Checklist is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (supplied with the plugin). In short:
 
 - **You may** use it for free, as an individual, employee, auditor, consultant or commercial organisation, including for internal and supplier audits and while delivering your own paid consulting or training. You may use the checklists you create however you like.
 - **You may not** sell it, rebrand it, hand it out as part of a paid product, course or service, or publish modified versions without written permission from QMSROOT.
@@ -38,7 +38,7 @@ QMSROOT Audit Checklist is © 2026 MAXCERT LTD, trading as QMSROOT, and free to 
 - **Preparation tool only:** it is not a certification, audit or regulatory-compliance guarantee.
 - **Separately licensed:** the QMSROOT platform, backend intelligence and integrations are not covered by this licence.
 
-The summary is for convenience; [LICENSE.md](LICENSE.md) governs.
+The summary is for convenience; the licence text itself governs.
 
 ## Disclosure
 Made by QMSROOT. Its output carries no promotional line, call to action, affiliate link, sponsored content or third-party advertising.
