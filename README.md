@@ -2,7 +2,7 @@
 
 Turn your own procedure into an audit checklist you can actually use: tailored, risk-based, with the evidence to sample. Free to use.
 
-**Status: version 0.1.1 (pilot).** Feedback welcome via https://qmsroot.com.
+**Status: version 0.1.2 (pilot).**
 
 ## What it does
 - **Quick setup:** tick-box options for standard, audit type, depth and format where your Claude app supports them (a short prose question otherwise), or just say "go" for defaults (ISO 13485, internal audit, standard depth, spreadsheet).
@@ -17,53 +17,28 @@ Turn your own procedure into an audit checklist you can actually use: tailored, 
 
 Pairs with **QMSROOT Mock Auditor**: build the checklist, then practise the audit.
 
-## Installation
-
-### Claude (web, desktop and Cowork)
-- **From the Claude directory (once listed):** open **Customize → Plugins → Discover**, search for "QMSROOT Audit Checklist" and add it.
-- **Before it is listed:** download this repository as a ZIP (green **Code** button → **Download ZIP**), then in Claude open **Customize → Plugins**, choose to add or upload a plugin, and select the ZIP.
-
-### Claude Code
-This plugin is listed in the QMSROOT marketplace:
-
-```bash
-claude plugin marketplace add QMSROOT/qmsroot-mock-auditor
-claude plugin install qmsroot-audit-checklist@qmsroot
-```
-
-### Check it works
+## Getting started
 Start a new conversation and type `/audit-checklist` or "make me an audit checklist". Claude should ask for the standard, audit type, depth and format.
 
-## What the plugin runs and sends
-The plugin contains only instructions and reference text. It runs no scripts, installs no packages, connects to no external services and sends no data anywhere. Documents you upload are handled by Claude like any other conversation content. The checklist is created with whatever spreadsheet or document tool your Claude session already has, or shown in the chat.
+## What it runs and sends
+The plugin is only instructions and reference text. It executes no code, reaches no outside service and sends your material nowhere. Documents you upload are handled by Claude like any other conversation content. The checklist is created with whatever spreadsheet or document tool your Claude session already has, or shown in the chat.
 
 ## Limitations
 - A preparation tool, not an audit, certification decision or regulatory advice. A completed checklist records what was seen; it is not a conformity decision.
 - Requirements are paraphrased; check clause numbers and wording against your licensed copy.
-- Many framework facts (editions, dates, timelines) are deliberately marked unverified; see `skills/audit-checklist/references/reference-status.md`.
+- Many framework facts (editions, dates, timelines) are deliberately marked unverified; the reference notes inside the plugin say which.
 - Anonymise everything you share. Your organisation's AI policy applies.
 
 ## Licence
-QMSROOT Audit Checklist is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (see [LICENSE.md](LICENSE.md)). In short:
+QMSROOT Audit Checklist is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (supplied with the plugin). In short:
 
-- **You may** install and use it for free, as an individual, employee, auditor, consultant or commercial organisation, including for internal and supplier audits and while delivering your own paid consulting or training. You may use the checklists you create however you like.
+- **You may** use it for free, as an individual, employee, auditor, consultant or commercial organisation, including for internal and supplier audits and while delivering your own paid consulting or training. You may use the checklists you create however you like.
 - **You may not** sell it, rebrand it, hand it out as part of a paid product, course or service, or publish modified versions without written permission from QMSROOT.
-- **QMSROOT keeps** its copyright and branding; notices and links must stay intact.
+- **QMSROOT keeps** its copyright and branding; notices must stay intact.
 - **Preparation tool only:** it is not a certification, audit or regulatory-compliance guarantee.
 - **Separately licensed:** the QMSROOT platform, backend intelligence and integrations are not covered by this licence.
 
-The summary is for convenience; [LICENSE.md](LICENSE.md) governs. For permissions or partnerships, contact QMSROOT via https://qmsroot.com.
+The summary is for convenience; the licence text itself governs.
 
-## Disclosure: no promotion in results
-
-This plugin is made by QMSROOT. Nothing it produces advertises QMSROOT: there is no promotional line, no call to action, no affiliate link, no sponsored content and no third-party advertising in the checklist or the reply that delivers it. QMSROOT is named as the author and this repository links to qmsroot.com, and that is the extent of it.
-
-## Contents
-```
-.claude-plugin/plugin.json   plugin manifest
-skills/audit-checklist/      checklist builder + references
-LICENSE.md                   QMSROOT Free-Use Licence
-```
-
----
-More at https://qmsroot.com
+## Disclosure
+Made by QMSROOT. Its output carries no promotional line, call to action, affiliate link, sponsored content or third-party advertising.
