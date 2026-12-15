@@ -63,7 +63,7 @@ The Software is an **educational audit-preparation tool**. It is not an audit, c
 
 ## 6. Separately licensed: QMSROOT platform and integrations
 
-This licence covers only the Software as defined above. It grants no rights to the QMSROOT platform, website, software services, backend logic, models, data, content libraries, APIs, connectors (including any future QMSROOT MCP connector) or other integrations. These are licensed separately under QMSROOT's own terms, and access to them may require an account, a subscription or acceptance of additional terms.
+This licence covers only the Software as defined above. It grants no rights to the QMSROOT platform, website, software services, backend logic, models, data, content libraries, APIs, connectors (including any future QMSROOT connector) or other integrations. These are licensed separately under QMSROOT's own terms, and access to them may require an account, a subscription or acceptance of additional terms.
 
 ## 7. No warranty
 

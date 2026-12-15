@@ -2,7 +2,7 @@
 
 Turn your own procedure into an audit checklist you can actually use: tailored, risk-based, with the evidence to sample. Free to use.
 
-**Status: version 0.1.4 (pilot).**
+**Status: version 0.1.5 (pilot).**
 
 ## What it does
 - **Quick setup:** tick-box options for standard, audit type, depth and format where your Claude app supports them (a short prose question otherwise), or just say "go" for defaults (ISO 13485, internal audit, standard depth, spreadsheet).
